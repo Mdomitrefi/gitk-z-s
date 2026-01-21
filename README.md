@@ -1,1 +1,3 @@
-# gitk-z-s
+# gitközös
+szia cica
+teszt
